@@ -272,7 +272,7 @@ pub struct FieldAt {
 /// error is reported, not just the first; there is data only without
 /// errors. Fields end with 0 (`Mod::end`).
 pub fn from_text(text: &str, meta: &Metadata) -> Parsed {
-    from_bni(&bni_rs::parse(text), meta)
+    from_bni(&bni_rs::parse_text(text), meta)
 }
 
 /// [`from_text`] for text already parsed as BNI. Its BNI errors count.
