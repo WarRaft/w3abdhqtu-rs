@@ -235,7 +235,7 @@ fn every_error_is_reported() {
             (9, 1, "fields of units have no level or data column".into()),
             (10, 1, "sets need format version 3; this is version 2".into()),
             (11, 1, "expected a field: its name or id (four letters, digits or `_`, or 0x and eight hex digits)".into()),
-            (12, 9, "between quoted parts only escapes: \\n \\r \\t or \\u{...}".into()),
+            (12, 9, "between quoted parts only escapes: \\n \\r \\t \\u{...} or \\x{..}".into()),
             (13, 8, "expected only the value; a string with a comma is quoted".into()),
         ]
     );
